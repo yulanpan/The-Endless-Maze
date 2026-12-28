@@ -7,7 +7,7 @@ Xiaolin counts the hours he studies and the runners who pass him on the track. T
 
 ## Watch the film
 
-[Download the film (MP4, 511 MiB)](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/The_Endless_Maze_Final.mp4) or open `The_Endless_Maze_Final.mp4` in the local `Release` folder. This is the complete film, including the opening title, English captions and closing credits. You can watch it without Premiere Pro.
+[Download the film (MP4, 511 MiB)](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/The_Endless_Maze_Final.mp4). This is the complete film, including the opening title, English captions and closing credits.
 
 | Running time | Picture | Sound |
 | --- | --- | --- |
@@ -15,12 +15,13 @@ Xiaolin counts the hours he studies and the runners who pass him on the track. T
 
 ## Open the edit
 
-GitHub’s **Download ZIP** and **Source code** archives omit the footage. If `Premiere_Project/Media` already contains 68 files, skip to step 3.
+1. Download [01_Premiere_Project.zip](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/01_Premiere_Project.zip) and [02_Additional_Media.zip](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/02_Additional_Media.zip). Extract both archives.
+2. Copy the 52 files inside `Additional_Media` into `Premiere_Project/Media`, alongside the 16 files already there.
+3. Open `Premiere_Project/The_Endless_Maze_Synced.prproj` in Premiere Pro and select **The Endless Maze**.
 
-1. Download [01_Premiere_Project.zip](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/01_Premiere_Project.zip) and [02_Additional_Media.zip](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/02_Additional_Media.zip) from [Releases](https://github.com/yulanpan/The-Endless-Maze/releases/latest). Extract both archives separately. The first contains the project and the first 16 media files.
-2. Copy all 52 files **inside** `Additional_Media` into `Premiere_Project/Media`, beside the first 16. Keep the filenames unchanged. The numbering skips 53. The 68 files include `Closing_titles_50fps.mp4`.
-3. Open `Premiere_Project/The_Endless_Maze_Synced.prproj` and select the sequence **The Endless Maze**. Use Premiere Pro 26.5.2, the version that saved the project, with the Impact effects and transitions installed. **Premiere Pro 25.5 cannot open this project directly.**
-4. If Premiere asks for missing media, choose **Locate**, select the matching file in `Media` and enable **Relink others automatically**. Allow time for Premiere to rebuild the audio waveforms.
+## Poster
+
+[Download the poster package](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/03_Poster.zip) for the layered Photoshop file, PNG and JPG exports, Barlow Condensed fonts and the illustrated design report.
 
 ## Where to look in the timeline
 
@@ -35,7 +36,7 @@ Times below use minutes and decimal seconds. At 50 fps, the end of the film is 0
 | 05:25–06:16 | The classroom sequence follows the six storyboard panels. | §2.9 |
 | 06:35.40–07:04.52 | V5 plays the final closing sequence, including the cream title and credits. | §2.7 |
 
-**To inspect the original title animation**, temporarily hide V5. On V2, select the title around 06:40 and open **Effect Controls → Motion** to see Position and Scale. The original rolling credits are on V4. Restore V5 before playback or export. The underlying graphics use earlier typography. `Artwork/Credits.png` is a reference image for the final credits.
+**To inspect the original title animation**, temporarily hide V5. On V2, select the title around 06:40 and open **Effect Controls → Motion** to see Position and Scale. The original rolling credits are on V4. Restore V5 before playback or export. `Artwork/Credits.png` is a reference image for the final credits.
 
 ## Generated footage and sound
 
@@ -49,4 +50,4 @@ We used our own campus images as references in Doubao and animated the stills wi
 
 The cast and crew recorded the voices. The soundtrack includes “You’re Somebody Else” by flora cash and “Go Solo” by Zwette featuring Tom Rosenthal. See the end credits and the technical report for the full cast, production roles, music credits and usage terms.
 
-Prepared for course assessment. No redistribution rights to the music are granted.
+Prepared for course assessment.
