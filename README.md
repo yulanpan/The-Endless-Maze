@@ -15,11 +15,11 @@ Xiaolin counts the hours he studies and the runners who pass him on the track. T
 
 ## Open the edit
 
-If `Premiere_Project/Media` already contains 68 files, skip to step 3.
+GitHub’s **Download ZIP** and **Source code** archives omit the footage. If `Premiere_Project/Media` already contains 68 files, skip to step 3.
 
 1. Download [01_Premiere_Project.zip](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/01_Premiere_Project.zip) and [02_Additional_Media.zip](https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/02_Additional_Media.zip) from [Releases](https://github.com/yulanpan/The-Endless-Maze/releases/latest). Extract both archives separately. The first contains the project and the first 16 media files.
 2. Copy all 52 files **inside** `Additional_Media` into `Premiere_Project/Media`, beside the first 16. Keep the filenames unchanged. The numbering skips 53. The 68 files include `Closing_titles_50fps.mp4`.
-3. Open `Premiere_Project/The_Endless_Maze_Synced.prproj` and select the sequence **The Endless Maze**. The project was saved in Premiere Pro 26.5.2. Use a compatible installation with the Impact effects and transitions used in the edit.
+3. Open `Premiere_Project/The_Endless_Maze_Synced.prproj` and select the sequence **The Endless Maze**. Use Premiere Pro 26.5.2, the version that saved the project, with the Impact effects and transitions installed. **Premiere Pro 25.5 cannot open this project directly.**
 4. If Premiere asks for missing media, choose **Locate**, select the matching file in `Media` and enable **Relink others automatically**. Allow time for Premiere to rebuild the audio waveforms.
 
 ## Where to look in the timeline
