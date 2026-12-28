@@ -1,0 +1,11 @@
+# Distribute large files through GitHub Releases.
+Release/
+Premiere_Project/Media/
+*.pek
+*.cfa
+*.prlock
+Adobe Premiere Pro Auto-Save/
+Adobe Premiere Pro Audio Previews/
+Adobe Premiere Pro Video Previews/
+.DS_Store
+Thumbs.db

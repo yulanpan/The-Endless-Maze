@@ -1,0 +1,21 @@
+01 Subtly Repeated Classroom Desks
+
+REFERENCE INPUT
+Use a frame from the live-action wide shot of students in the study room at source time 00:05. Both classroom sequences should use this same reference to match the furniture. Upload the reference for still-image generation, then upload the approved empty still for image-to-video generation.
+
+FIRST-FRAME IMAGE PROMPT
+Use the supplied live-action study-room reference to match the classroom's furniture, materials and practical lighting. Create a photorealistic 16:9 horizontal film still of the same university study room with everyone and their personal belongings removed. Preserve the individual pale cream laminate desktops, dark desktop edges, light-grey metal supports and grey perforated plastic chair backs. The room should look like an ordinary, functional campus study room.
+
+Place the camera at the eye level of a seated student. Look straight along a narrow aisle with an orderly row of desks on each side and nearby desktop edges partly visible at the lower corners. Maintain a level camera, natural perspective, one clear vanishing point and realistic furniture proportions. The distant rows may appear slightly denser, making the classroom feel a little deeper than expected. Keep the effect subtle enough to register as a fleeting uneasy impression. Use cool-neutral practical indoor light, soft natural shadows and stable, realistic exposure. Keep foreground edges and midground furniture clearly defined.
+
+IMAGE-TO-VIDEO PROMPT
+Using the approved empty study-room still as the first frame, create an 8-second photorealistic live-action shot in horizontal 16:9 at 1920 x 1080. Make it a single continuous point-of-view shot. Move the camera extremely slowly forward along the narrow aisle at seated eye height. Start at the intended steady speed and maintain it through the last frame. Keep the camera level and the central vanishing point stable. Let near desk edges drift outward naturally through parallax as the camera advances.
+
+Preserve the cream desks, dark edging, light-grey supports, grey perforated chairs, cool-neutral lighting and realistic classroom materials. All desks and chairs remain fixed in world space. Their shapes, proportions and spacing stay consistent. The slight extra depth is already present in the first frame. Keep the distant repetitions understated and the room recognisable as a normal classroom. Maintain consistent focus and exposure. Keep the first and last seconds usable for trimming. Deliver the shot silent.
+
+NEGATIVE PROMPT
+people, silhouettes, human reflections, bags, readable writing, captions, logos, watermarks, vast infinite hall, fantasy architecture, spontaneously appearing furniture, sliding desks, floating objects, changing chair design, melting, warped perspective, fisheye distortion, camera shake, spinning, snap zoom, flicker, exposure shifts, scene cuts, fades, music, dialogue
+
+FINAL EDIT
+38_ai_classroom_desks.mp4 on V1, 00:40.00–00:42.00 (minutes and decimal seconds).
+The final cut uses one two-second insert between live-action study shots.

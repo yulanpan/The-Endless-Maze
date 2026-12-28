@@ -1,0 +1,21 @@
+02 Endless Red Corridor
+
+REFERENCE INPUT
+Main reference: the live-action shot approaching the camera in the red corridor at source time 00:03. Secondary reference: the front-facing running shot in the same corridor at source time 00:04. Use these as architectural references. Generate an empty still with the floor below and the ceiling above before animating it.
+
+FIRST-FRAME IMAGE PROMPT
+Use the supplied live-action photographs to recreate the same narrow campus corridor. Match the matte dark-red walls, grey metal-grid ceiling, dark grey floor and small subdued green indicator lights. Remove the student and other human traces. The floor is below and the ceiling above. Roll the camera approximately 8 degrees clockwise, with a slight, deliberate tilt. Look straight along the centre line toward a single central vanishing point.
+
+Repeat the existing architectural bays at consistent intervals far into the distance. Preserve the real corridor's narrow proportions and solid construction in the foreground. Let the distant passage recede gradually into dimness with no visible end wall, exit or bend. Use subdued practical lighting and low but readable exposure, with realistic texture and restrained green lights. Compose as a photorealistic horizontal 16:9 film still.
+
+IMAGE-TO-VIDEO PROMPT
+Using the approved empty red-corridor still as the first frame, create a 10-second photorealistic live-action shot in horizontal 16:9 at 1920 x 1080. In one continuous take, move slowly forward along the centre of the corridor at a steady walking pace. Hold the same approximately 8-degree clockwise roll throughout. Keep the central vanishing point stable and allow the near walls and ceiling grid to move past the camera with natural parallax.
+
+The corridor is already impossibly long in the first frame. Repeated structural bays remain rigid and evenly spaced, and their far end appears just as distant as the camera advances. Retain dark-red walls, grey metal grid, dark floor, faint green indicator lights and steady, readable low light. Preserve the same exposure, wall materials, perspective and speed across the whole take. Leave stable moving footage at both ends for trimming. Deliver the shot silent.
+
+NEGATIVE PROMPT
+people, silhouettes, reflections of people, visible end wall, exit reveal, turning corner, readable signs, captions, logos, watermarks, portals, glowing tunnel effects, collapsing ceiling, melting walls, extending geometry during motion, handheld shake, rotating camera, fisheye distortion, rapid zoom, strobing, flashing indicator lights, abrupt stops, cuts, fades, music, dialogue
+
+FINAL EDIT
+39_ai_endless_red_corridor.mp4 on V1, 03:18.72–03:25.72 (minutes and decimal seconds).
+The seven-second corridor passage spans two adjacent timeline clips. The blur changes at 03:22.30.

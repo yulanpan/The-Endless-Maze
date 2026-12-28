@@ -1,0 +1,27 @@
+Original English Prompts from the Screenplay Appendix
+
+These prepared prompts are from the screenplay appendix and correspond to Appendix A of the technical report. Files 01–03 include expanded shot notes and the exact intervals used in the final edit.
+
+01 Subtly Repeated Classroom Desks
+
+REFERENCE FRAME
+Create an empty university study-room view based on the supplied furniture reference. Preserve the pale cream individual desks with dark edges, light-grey metal supports and grey perforated chair backs. Use a low, seated-eye-level view along a narrow aisle, with nearby desk edges dominant. Repeat the far rows just slightly more densely than in a normal classroom. Keep the room recognisable and physically solid, with subdued cool-neutral practical light. No students, human silhouettes, portraits or readable text. Photorealistic 16:9.
+
+VIDEO
+Create an 8-second photorealistic continuous shot from the supplied empty study-room frame. Move the camera very slowly forward along the aisle. Repeated desks in the distance make the room feel subtly too deep, while the near furniture stays fixed in shape, position and spacing. The effect should be a brief uneasy impression within an ordinary classroom. Keep the same pale desks and grey perforated chairs, natural materials and cool-neutral exposure. Do not reveal a spectacular infinite hall yet. No people, flying or multiplying furniture, melting, camera spins, text or sound. Maintain steady usable movement throughout.
+
+02 Endless Red Corridor
+
+REFERENCE FRAME
+Use the supplied corridor image as an architectural reference. Create an empty version of the same narrow campus corridor, preserving its matte dark-red walls, grey metal-grid ceiling, dark grey floor and small green indicator lights. Remove the student. Orient the floor below and the ceiling above, with a slight 8-degree clockwise camera tilt. Extend the existing architecture into a very long continuous corridor with one central vanishing point. Keep the near walls rigid and believable; the far end recedes into low light. Photorealistic, subdued practical lighting, 16:9. No people or readable signage.
+
+VIDEO
+Create a continuous 10-second photorealistic live-action shot in 16:9, starting from the supplied empty red-corridor frame. Move the camera slowly forward along the centre of the corridor at a steady walking pace. Preserve the dark-red walls, grey metal-grid ceiling, dark grey floor, subdued green indicator lights and slight fixed camera tilt. Repeated structural bays continue far into the distance, so the far end never seems to get closer. Nearby walls and ceiling remain solid and geometrically stable; the endless feeling comes from depth and repetition. Maintain dark, realistic exposure and a clear central vanishing point. Keep the entire shot continuous with steady motion and usable frames at both ends. No people, spinning, portals, melting walls, rapid zooms, readable text, titles or subtitles. Silent video; sound will be added in editing.
+
+03 Infinitely Repeated Classroom Desks
+
+REFERENCE FRAME
+Use the supplied classroom image as a furniture-design reference. Create an empty, dim university study room filled with orderly rows of the same individual desks and chairs: pale cream laminate desktops with dark edges, light grey metal supports, and grey perforated plastic chair backs. Remove all students and personal belongings. Arrange the furniture in rigid repeated rows on both sides of a narrow central aisle, extending far beyond a normal classroom into darkness. Keep the camera level at seated eye height with one central vanishing point. Use subdued cool-grey practical lighting, realistic materials and natural shadows. Photorealistic 16:9. No people, readable writing or text overlays.
+
+VIDEO
+Create a continuous 10-second photorealistic live-action shot in 16:9, starting from the supplied empty classroom frame. Slowly dolly the camera backward along the central aisle, revealing more rows of the same pale cream desks and grey chairs in the foreground. Every desk and chair stays completely stationary and keeps its original shape, spacing and proportions. The repeated rows extend into a very distant, dim background, making the room feel impossibly large. Keep the camera level, the central vanishing point stable, and the motion slow and smooth. Preserve the muted cool-grey lighting and ordinary classroom materials. Keep the shot continuous with steady frames at both ends. No students, flying furniture, stretching desks, morphing objects, portals, readable text, titles or subtitles. Silent video; sound will be added in editing.

@@ -1,0 +1,21 @@
+03 Infinitely Repeated Classroom Desks
+
+REFERENCE INPUT
+Use the live-action wide shot of students in the study room at source time 00:05 to match the furniture. Refer to the approved still for shot 01 for visual continuity. Establish a deeper arrangement in a new empty still before animating.
+
+FIRST-FRAME IMAGE PROMPT
+Use the supplied classroom photograph to match the material and design of the individual pale cream laminate desks, dark desktop edges, light-grey metal supports and grey perforated plastic chair backs. These desks and chairs should match the earlier classroom shot. Create an empty, dim university study room with no students, bags or belongings. Arrange identical furniture in rigid rows on both sides of a narrow central aisle. Maintain regular spacing all the way into a dim, very distant background, making the classroom immediately feel impossibly deep.
+
+Place the camera level at seated eye height, looking straight down the centre of the aisle. Use one stable central vanishing point, natural photographic perspective and clear foreground furniture. Use muted cool-grey practical light with realistic shadows, and let the distant rows disappear gradually into darkness. Keep furniture materials and proportions mundane and physically plausible. Frame as a photorealistic horizontal 16:9 film still.
+
+IMAGE-TO-VIDEO PROMPT
+Using the approved empty infinite-classroom still as the first frame, create a 10-second photorealistic live-action shot in horizontal 16:9 at 1920 x 1080. In a single continuous take, dolly slowly backward along the central aisle. Keep the camera level at seated eye height and pointed straight toward the same central vanishing point. Hold a controlled, steady speed throughout.
+
+As the camera retreats, reveal additional nearby desks and chairs through the lower sides of the frame by natural parallax. Every piece of furniture is already in place when the shot begins. Preserve each object's world position, spacing, shape and proportions. Keep the pale cream tops, dark edges, grey metal supports and grey perforated chair backs consistent with the earlier study-room shot. Let the repeated rows extend into the dim distance throughout, creating a quiet, exhausting sense of repetition. Maintain cool-grey practical lighting, stable focus and exposure, and a readable foreground. Keep the shot usable at both ends for trimming. Deliver it silent.
+
+NEGATIVE PROMPT
+people, silhouettes, faces, belongings, library benches, office cubicles, shifting aisle width, floating desks, sliding chairs, furniture spawning into view, furniture morphing or stretching, warped geometry, visible hall boundary, portals, unstable perspective, camera spin, vertical bob, artificial zoom, flicker, exposure changes, cuts, fades, readable text, subtitles, logos, watermarks, music, dialogue
+
+FINAL EDIT
+40_ai_repeating_desks.mp4 on V1, 03:25.72–03:32.72 (minutes and decimal seconds).
+The camera pulls back down the aisle for seven seconds immediately after the corridor.
