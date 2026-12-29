@@ -17,6 +17,7 @@ if (zh) {
 function playAt(seconds) {
   start.hidden = true
   video.hidden = false
+  if (!video.readyState && seconds > 0) video.src = 'film.mp4#t=' + seconds
   video.currentTime = seconds
   video.play().catch(() => {
     if (video.error) document.querySelector('#fallback').hidden = false
@@ -26,7 +27,8 @@ function playAt(seconds) {
     video.scrollIntoView({block:'center'})
   }
 }
-start.onclick = () => playAt(0)
+let cue = 0
+start.onclick = () => playAt(cue)
 for (const item of scenes) item.onclick = () => playAt(Number(item.dataset.time))
 video.ontimeupdate = () => {
   const current = scenes.findLast(item => video.currentTime >= Number(item.dataset.time) && video.currentTime < Number(item.dataset.end))
@@ -41,4 +43,14 @@ video.onended = () => {
   for (const item of scenes) item.removeAttribute('aria-current')
 }
 const seek = Number(url.searchParams.get('t'))
-if (seek > 0 && seek < 424.52) playAt(seek)
+const selected = scenes.find(item => Number(item.dataset.time) === seek)
+if (selected) {
+  cue = seek
+  const label = document.createElement('span')
+  label.textContent = selected.querySelector('time').textContent + '　' + selected.querySelector('span').textContent
+  start.querySelector('img').src = selected.querySelector('img').src
+  start.classList.add('selected')
+  start.setAttribute('aria-label', (zh ? '播放 ' : 'Play ') + label.textContent)
+  start.append(label)
+  language.href += '&t=' + seek
+}
