@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Endless Maze · Short film</title>
+<meta name="description" content="A university student keeps counting the runners who pass him. Watch The Endless Maze, a seven-minute short film.">
+<meta property="og:title" content="The Endless Maze · 无尽迷宫">
+<meta property="og:description" content="Finding my own way, at my own pace.">
+<meta property="og:type" content="video.movie">
+<meta property="og:url" content="https://yulanpan.github.io/The-Endless-Maze/">
+<meta property="og:image" content="https://yulanpan.github.io/The-Endless-Maze/preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="maze.svg">
+<link rel="stylesheet" href="screen.css">
+<script src="screen.js" defer></script>
+</head>
+<body>
+<header>
+  <h1><img width="45" height="28" src="maze.svg" alt="">The Endless Maze</h1>
+  <nav>
+    <a href="poster.jpg" data-zh="海报">Poster</a>
+    <a href="https://github.com/yulanpan/The-Endless-Maze" id="repo" data-zh="工程">Project</a>
+    <a id="language" lang="zh-Hans" href="?lang=zh">中文</a>
+  </nav>
+</header>
+<main>
+  <div class="screen">
+    <video playsinline controls preload="none" src="film.mp4" aria-label="The Endless Maze" hidden></video>
+    <button id="start" aria-label="Play The Endless Maze"><img src="cover.svg" width="1920" height="840" alt="The Endless Maze"></button>
+    <noscript><a href="film.mp4">Play the film / 播放影片</a></noscript>
+  </div>
+  <div class="info">
+    <span data-zh="7 分 04 秒 · 英文字幕">7 min 04 sec · English subtitles</span>
+    <a href="https://github.com/yulanpan/The-Endless-Maze/releases/latest/download/The_Endless_Maze_Final.mp4"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg><span data-zh="下载原片 1080p">Download 1080p</span></a>
+  </div>
+  <p hidden id="fallback"><a href="film.mp4" data-zh="在浏览器中打开影片">Open the film in your browser</a></p>
+  <section>
+    <h2 data-zh="从这里开始看">Jump to a scene</h2>
+    <div class="scenes">
+      <button data-time="76" data-end="86"><img src="study.jpg" alt=""><span data-zh="自习室">The study room</span><time>01:16</time></button>
+      <button data-time="86" data-end="100"><img src="track.jpg" alt=""><span data-zh="夜跑">The night run</span><time>01:26</time></button>
+      <button data-time="240" data-end="248"><img src="mirror.jpg" alt=""><span data-zh="镜中人">The mirror</span><time>04:00</time></button>
+      <button data-time="325" data-end="376"><img src="classroom.jpg" alt=""><span data-zh="同桌">The classmate</span><time>05:25</time></button>
+    </div>
+  </section>
+</main>
+<footer>
+  <p data-zh="主创　Yulan Pan, Xuanning Huang, Sitong Wu, Sihan Du">A film by Yulan Pan, Xuanning Huang, Sitong Wu and Sihan Du</p>
+  <a href="https://github.com/yulanpan/The-Endless-Maze/releases/latest" data-zh="全部下载">All downloads</a>
+</footer>
+</body>
+</html>
