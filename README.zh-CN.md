@@ -26,11 +26,11 @@
 
 <br clear="right">
 
-## 从这四个镜头看起
+## 五幕故事
 
-[![小林伏案写字](docs/study.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=76) | [![跑在小林前面的人](docs/track.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=86) | [![小林与镜中的自己对视](docs/mirror.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=240) | [![同学坐在电脑前](docs/classroom.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=325)
-:---:|:---:|:---:|:---:
-[01:16 · 自习](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=76) | [01:26 · 夜跑](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=86) | [04:00 · 镜子](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=240) | [05:25 · 同桌](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=325)
+[![小林追赶前面的跑者](docs/pace.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=18) | [![小林听面试官提问](docs/interview.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=128) | [![小林低下头，镜中的他却抬起头](docs/reflection.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=184) | [![小林在栏杆前抬头远望](docs/landing.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=255) | [![小林和同学一起检查代码](docs/together.jpg)](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=315)
+:---:|:---:|:---:|:---:|:---:
+**Act I**<br>[追赶](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=18)<br>00:18 | **Act II**<br>[面试](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=128)<br>02:08 | **Act III**<br>[镜中对峙](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=184)<br>03:04 | **Act IV**<br>[抬头](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=255)<br>04:15 | **Act V**<br>[并肩](https://yulanpan.github.io/The-Endless-Maze/?lang=zh&t=315)<br>05:15
 
 ## 打开剪辑工程
 

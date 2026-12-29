@@ -24,11 +24,11 @@ A short film by **Yulan Pan, Xuanning Huang, Sitong Wu and Sihan Du** for CS317F
 
 <br clear="right">
 
-## Four scenes
+## The film in five acts
 
-[![Xiaolin at his desk](docs/study.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=76) | [![Runners ahead of Xiaolin](docs/track.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=86) | [![Xiaolin faces his reflection](docs/mirror.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=240) | [![XiaoWu at her laptop](docs/classroom.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=325)
-:---:|:---:|:---:|:---:
-[01:16 · Study](https://yulanpan.github.io/The-Endless-Maze/?t=76) | [01:26 · Run](https://yulanpan.github.io/The-Endless-Maze/?t=86) | [04:00 · Mirror](https://yulanpan.github.io/The-Endless-Maze/?t=240) | [05:25 · Class](https://yulanpan.github.io/The-Endless-Maze/?t=325)
+[![Xiaolin runs behind the other students](docs/pace.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=18) | [![Xiaolin listens to the interviewer](docs/interview.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=128) | [![The reflection looks up while Xiaolin bows his head](docs/reflection.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=184) | [![Xiaolin looks out from the landing](docs/landing.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=255) | [![Xiaolin and XiaoWu work through the code together](docs/together.jpg)](https://yulanpan.github.io/The-Endless-Maze/?t=315)
+:---:|:---:|:---:|:---:|:---:
+**Act I**<br>[Keeping Pace](https://yulanpan.github.io/The-Endless-Maze/?t=18)<br>00:18 | **Act II**<br>[The Interview](https://yulanpan.github.io/The-Endless-Maze/?t=128)<br>02:08 | **Act III**<br>[The Mirror](https://yulanpan.github.io/The-Endless-Maze/?t=184)<br>03:04 | **Act IV**<br>[Looking Up](https://yulanpan.github.io/The-Endless-Maze/?t=255)<br>04:15 | **Act V**<br>[Side by Side](https://yulanpan.github.io/The-Endless-Maze/?t=315)<br>05:15
 
 ## Inside the edit
 

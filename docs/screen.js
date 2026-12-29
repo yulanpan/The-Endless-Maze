@@ -43,12 +43,15 @@ video.onended = () => {
   for (const item of scenes) item.removeAttribute('aria-current')
 }
 const seek = Number(url.searchParams.get('t'))
-const selected = scenes.find(item => Number(item.dataset.time) === seek)
+// Retain the original scene links shared before the five-act navigation.
+const oldScenes = {76:'study', 86:'track', 240:'mirror', 325:'classroom'}
+const selected = scenes.find(item => seek >= Number(item.dataset.time) && seek < Number(item.dataset.end))
 if (selected) {
   cue = seek
   const label = document.createElement('span')
-  label.textContent = selected.querySelector('time').textContent + '　' + selected.querySelector('span').textContent
-  start.querySelector('img').src = selected.querySelector('img').src
+  const time = [Math.floor(seek / 60), Math.floor(seek % 60)].map(n => String(n).padStart(2,'0')).join(':')
+  label.textContent = selected.querySelector('b').textContent + ' · ' + selected.querySelector('span').textContent + '　' + time
+  start.querySelector('img').src = oldScenes[seek] ? oldScenes[seek] + '.jpg' : selected.querySelector('img').src
   start.classList.add('selected')
   start.setAttribute('aria-label', (zh ? '播放 ' : 'Play ') + label.textContent)
   start.append(label)
