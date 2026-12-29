@@ -76,9 +76,9 @@
 <table>
 <tr>
 <td width="33%"><a href="stills/storyboard.jpg"><img src="stills/storyboard.jpg" width="100%" alt="教室戏手绘六格分镜"></a></td>
-<td width="67%"><a href="stills/single.jpg"><img src="stills/single.jpg" width="49%" alt="小林靠窗写字"></a> <a href="stills/laptop.jpg"><img src="stills/laptop.jpg" width="49%" alt="同学从电脑后抬起头"></a><br>
-<a href="stills/crossing.jpg"><img src="stills/crossing.jpg" width="49%" alt="她穿过过道"></a> <a href="stills/seated.jpg"><img src="stills/seated.jpg" width="49%" alt="同一镜头里，她坐到他身边"></a><br>
-<a href="stills/close.jpg"><img src="stills/close.jpg" width="49%" alt="两人凑近电脑"></a> <a href="stills/wide.jpg"><img src="stills/wide.jpg" width="49%" alt="切回过道全景"></a></td>
+<td width="67%"><a href="stills/single.jpg"><img src="stills/single.jpg" width="48%" alt="小林靠窗写字"></a> <a href="stills/laptop.jpg"><img src="stills/laptop.jpg" width="48%" alt="同学从电脑后抬起头"></a><br>
+<a href="stills/crossing.jpg"><img src="stills/crossing.jpg" width="48%" alt="她穿过过道"></a> <a href="stills/seated.jpg"><img src="stills/seated.jpg" width="48%" alt="同一镜头里，她坐到他身边"></a><br>
+<a href="stills/close.jpg"><img src="stills/close.jpg" width="48%" alt="两人凑近电脑"></a> <a href="stills/wide.jpg"><img src="stills/wide.jpg" width="48%" alt="切回过道全景"></a></td>
 </tr>
 </table>
 

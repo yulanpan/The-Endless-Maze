@@ -74,9 +74,9 @@ Look for the words **“EMPTY SEAT”** in the first panel of our storyboard. Xi
 <table>
 <tr>
 <td width="33%"><a href="stills/storyboard.jpg"><img src="stills/storyboard.jpg" width="100%" alt="The original six-panel classroom storyboard"></a></td>
-<td width="67%"><a href="stills/single.jpg"><img src="stills/single.jpg" width="49%" alt="Xiaolin writes by the window"></a> <a href="stills/laptop.jpg"><img src="stills/laptop.jpg" width="49%" alt="XiaoWu looks up"></a><br>
-<a href="stills/crossing.jpg"><img src="stills/crossing.jpg" width="49%" alt="XiaoWu crosses the aisle"></a> <a href="stills/seated.jpg"><img src="stills/seated.jpg" width="49%" alt="She sits down in the same shot"></a><br>
-<a href="stills/close.jpg"><img src="stills/close.jpg" width="49%" alt="They lean in towards the laptop"></a> <a href="stills/wide.jpg"><img src="stills/wide.jpg" width="49%" alt="Back to the wide shot from the aisle"></a></td>
+<td width="67%"><a href="stills/single.jpg"><img src="stills/single.jpg" width="48%" alt="Xiaolin writes by the window"></a> <a href="stills/laptop.jpg"><img src="stills/laptop.jpg" width="48%" alt="XiaoWu looks up"></a><br>
+<a href="stills/crossing.jpg"><img src="stills/crossing.jpg" width="48%" alt="XiaoWu crosses the aisle"></a> <a href="stills/seated.jpg"><img src="stills/seated.jpg" width="48%" alt="She sits down in the same shot"></a><br>
+<a href="stills/close.jpg"><img src="stills/close.jpg" width="48%" alt="They lean in towards the laptop"></a> <a href="stills/wide.jpg"><img src="stills/wide.jpg" width="48%" alt="Back to the wide shot from the aisle"></a></td>
 </tr>
 </table>
 
